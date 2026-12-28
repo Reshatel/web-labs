@@ -1,0 +1,10 @@
+.app-container{display:flex;flex-wrap:wrap;gap:1rem}
+.card{flex:1 1 220px;padding:1.5rem;border-radius:12px;background:#fff;border-left:5px solid #3949ab}
+.greeting-card h1{margin:0 0 .5rem;font-size:1.4rem}
+.greeting-card p{margin:0;color:#625b71}
+.greeting-card:nth-child(2){border-color:#00897b}
+.counter-card{border-color:#ffb300;text-align:center}
+.counter-card h2{margin:0}
+.count{margin:.5rem 0 1rem;font-size:3rem;font-weight:700;color:#3949ab;animation:bump .3s ease}
+.counter-card button{border:0;border-radius:20px;padding:.6rem 1.4rem;background:#3949ab;color:#fff;font:inherit;cursor:pointer}
+@keyframes bump{from{transform:scale(1.4);opacity:.4}}

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author" content="Maksym Ostapchuk">
+<meta name="description" content="Сторінка-візитівка Максима Остапчука, frontend-розробника.">
+<title>Візитівка Максима Остапчука</title>
+<style>
+body{margin:0;font-family:Roboto,Arial,sans-serif;background:#f5f6fa;color:#1c1b1f}
+header{display:flex;flex-direction:column;align-items:center;gap:.25rem;padding:2rem 1rem;background:#3949ab;color:#fff;text-align:center}
+header img{width:112px;height:112px;border-radius:50%;margin-bottom:.5rem;animation:pop .6s cubic-bezier(.2,.8,.2,1) both}
+h1{margin:0;font-size:1.75rem}
+header p{margin:0;color:#c5cae9}
+main{max-width:640px;margin:0 auto;padding:1.5rem 1rem;display:grid;gap:1rem}
+section{background:#fff;border-radius:12px;padding:1.25rem 1.5rem;animation:rise .5s ease both}
+section:nth-child(2){animation-delay:.1s}
+section:nth-child(3){animation-delay:.2s}
+h2{margin:0 0 .75rem;font-size:1.1rem;color:#3949ab}
+ul{margin:0;padding-left:1.25rem;display:grid;gap:.35rem}
+a{color:#3949ab}
+footer{text-align:center;padding:1.5rem;color:#625b71;font-size:.9rem}
+@keyframes pop{from{transform:scale(.6);opacity:0}}
+@keyframes rise{from{transform:translateY(16px);opacity:0}}
+</style>
+</head>
+<body>
+<header>
+<img src="photo.svg" alt="Фото Максима Остапчука" width="112" height="112">
+<h1>Максим Остапчук</h1>
+<p>Junior Frontend Developer</p>
+</header>
+<main>
+<section>
+<h2>Про мене</h2>
+<p>Магістрант спеціальності «Комп’ютерні науки». Працюю з React та Next.js, люблю анімації на GSAP і 3D у браузері. Маю близько пів року комерційного досвіду у веб-розробці.</p>
+</section>
+<section>
+<h2>Мої навички</h2>
+<ul>
+<li>HTML5 та семантична розмітка</li>
+<li>CSS3, Flexbox, Grid, Tailwind CSS</li>
+<li>JavaScript, TypeScript</li>
+<li>React, Next.js</li>
+<li>GSAP, Three.js / React Three Fiber</li>
+<li>Git та GitHub</li>
+</ul>
+</section>
+<section>
+<h2>Контакти</h2>
+<ul>
+<li>Email: <a href="mailto:13616894@cuspu.edu.ua">13616894@cuspu.edu.ua</a></li>
+<li>GitHub: <a href="https://github.com/Reshatel" target="_blank" rel="noopener">github.com/Reshatel</a></li>
+</ul>
+</section>
+</main>
+<footer>
+<p>&copy; 2026 Максим Остапчук. Усі права захищено.</p>
+</footer>
+</body>
+</html>

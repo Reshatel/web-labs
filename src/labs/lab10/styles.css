@@ -1,0 +1,14 @@
+.todo-app{max-width:480px;margin:0 auto}
+.todo-app h1{margin:0 0 1rem;font-size:1.4rem}
+.todo-app form{display:flex;gap:.5rem;margin-bottom:1rem}
+.todo-app input{flex:1;min-width:0;padding:.65rem .9rem;border:2px solid #c5cae9;border-radius:8px;font:inherit;outline:none;background:#fff;color:#1c1b1f}
+.todo-app input:focus{border-color:#3949ab}
+.todo-app form button{border:0;border-radius:20px;padding:.6rem 1.2rem;background:#3949ab;color:#fff;font:inherit;cursor:pointer}
+.todo-list{display:grid;gap:.5rem}
+.todo-item{display:flex;justify-content:space-between;align-items:center;gap:.5rem;padding:.75rem 1rem;background:#fff;border-radius:10px;border-left:5px solid #ffb300;animation:slide .3s ease both;transition:border-color .25s,opacity .25s}
+.todo-item span{flex:1;cursor:pointer;transition:color .25s}
+.todo-item.completed{border-color:#43a047;opacity:.65}
+.todo-item.completed span{text-decoration:line-through}
+.todo-item button{border:0;border-radius:50%;width:30px;height:30px;background:#ffebee;color:#c62828;cursor:pointer}
+.todo-empty{text-align:center;color:#625b71}
+@keyframes slide{from{opacity:0;transform:translateX(-14px)}}

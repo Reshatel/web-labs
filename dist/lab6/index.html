@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interactive Page</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<section class="block">
+<h2>Завдання 1. Зміна кольору</h2>
+<button id="color-toggle-btn">Змінити колір</button>
+<div id="color-box"></div>
+</section>
+<section class="block">
+<h2>Завдання 2. Модальне вікно</h2>
+<button id="open-modal-btn">Відкрити вікно</button>
+</section>
+<section class="block">
+<h2>Завдання 3. Валідація форми</h2>
+<form id="feedback-form" novalidate>
+<input type="text" id="feedback-input" placeholder="Ваш відгук">
+<button type="submit">Надіслати</button>
+<p id="form-message"></p>
+</form>
+</section>
+<div id="modal" class="modal hidden">
+<div class="modal-content">
+<button id="close-modal-btn" aria-label="Закрити">&times;</button>
+<p>Це модальне вікно.</p>
+</div>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>
