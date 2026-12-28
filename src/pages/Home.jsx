@@ -19,6 +19,7 @@ export default function Home() {
           <p className="lead">Лабораторні роботи 1–13: від семантичного HTML до full stack на React та Express. Кожна робота — окрема сторінка з робочим результатом, кодом і відповідями на контрольні запитання.</p>
           <div className="hero-meta">
             <span>Максим Остапчук</span>
+            <span>Frontend Developer · СКЛОРЕСУРС</span>
             <span>13 робіт</span>
           </div>
         </div>
